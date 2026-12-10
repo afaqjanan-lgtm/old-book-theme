@@ -1,0 +1,5 @@
+{
+  "name": "old-book-theme",
+  "owner": { "name": "afaqjanan-lgtm" },
+  "plugins": [{ "name": "old-book", "source": "./" }]
+}
